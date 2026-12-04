@@ -181,26 +181,33 @@ function renderVideos(videos) {
           class="open-video-modal relative block w-full aspect-video overflow-hidden bg-stone-950 text-left cursor-pointer"
         >
           <img
+            src="assets/images/hero-stage.jpg"
+            alt=""
+            loading="lazy"
+            class="absolute inset-0 w-full h-full object-cover opacity-55"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-amber-950/30"></div>
+          <img
             src="${video.thumbnail}"
             alt="${video.title}"
             loading="lazy"
-            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-85 group-hover:opacity-100"
+            class="relative z-10 w-full h-full object-contain object-top pt-2 transition-transform duration-500 group-hover:scale-105 drop-shadow-[0_10px_25px_rgba(0,0,0,0.9)]"
           />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
+          <div class="absolute inset-0 z-10 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
 
           <!-- Play Button -->
-          <div class="absolute inset-0 flex items-center justify-center">
+          <div class="absolute inset-0 z-20 flex items-center justify-center">
             <div class="w-14 h-14 rounded-full bg-amber-500/95 text-stone-950 flex items-center justify-center shadow-2xl shadow-amber-500/30 transition-transform duration-300 group-hover:scale-110">
               <svg class="w-6 h-6 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
             </div>
           </div>
 
-          <div class="absolute top-3 left-3 flex items-center gap-2">
+          <div class="absolute top-3 left-3 z-20 flex items-center gap-2">
             <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-black/75 text-amber-300 border border-amber-500/30">
               ${video.tag}
             </span>
           </div>
-          <span class="absolute bottom-3 right-3 px-2 py-0.5 rounded bg-black/80 text-[11px] font-medium text-stone-200">
+          <span class="absolute bottom-3 right-3 z-20 px-2 py-0.5 rounded bg-black/80 text-[11px] font-medium text-stone-200">
             ${video.duration}
           </span>
         </button>
