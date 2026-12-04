@@ -2,9 +2,26 @@
  * ============================================================================
  * CONFIGURAÇÃO CENTRAL — SITE OFICIAL FABIO VARELA (TOUR 2K27)
  * ============================================================================
- * Edite apenas este arquivo quando receber os links oficiais, telefone de
- * contratação, PDF do Press Kit e datas atualizadas da agenda.
+ * Links oficiais do artista integrados. Para atualizar datas de shows ou
+ * adicionar o PDF do Press Kit, basta editar este arquivo.
  */
+
+const OFFICIAL_LINKS = {
+  whatsappBooking:
+    "https://wa.me/5548996345060?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20or%C3%A7amento%20para%20show%20do%20Fabio%20Varela.",
+  instagram:
+    "https://www.instagram.com/fabiovarelaoficial?hvrq=MWV0ZGIwbXVzeDZ3MA%3D%3D&utm_source=qr",
+  tiktok:
+    "https://www.tiktok.com/@fabiovarelaoficial?_r=1&_t=ZS-9BJftGsAzBc",
+  youtubeChannel:
+    "https://youtube.com/@fabiovarela-oficial?si=YwqU4LW_Mb4TBELm",
+  spotifyArtist:
+    "https://open.spotify.com/artist/25B5GoSAcFVkjBPK8WlnI3?si=iPk6-ugiT6eWDIZsHMKVgw&utm_source=copy-link",
+  appleMusicArtist: "https://music.apple.com/",
+  deezerArtist: "https://www.deezer.com/",
+  pressKitPdf:
+    "https://wa.me/5548996345060?text=Ol%C3%A1!%20Gostaria%20de%20receber%20o%20Press%20Kit%202K27%20do%20Fabio%20Varela.",
+};
 
 window.SITE_CONFIG = {
   artist: {
@@ -16,18 +33,7 @@ window.SITE_CONFIG = {
     tourLabel: "TOUR 2K27 • MÍDIA KIT OFICIAL",
   },
 
-  // Links de Contato e Redes Sociais (Área do Contratante)
-  links: {
-    whatsappBooking:
-      "https://wa.me/5548999999999?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20or%C3%A7amento%20para%20show%20do%20Fabio%20Varela.",
-    instagram: "https://instagram.com/fabiovarelaoficial",
-    tiktok: "https://tiktok.com/@fabiovarelaoficial",
-    youtubeChannel: "https://youtube.com/@fabiovarela-oficial",
-    spotifyArtist: "https://open.spotify.com/",
-    appleMusicArtist: "https://music.apple.com/",
-    deezerArtist: "https://www.deezer.com/",
-    pressKitPdf: "#press-kit-indisponivel-ainda", // Substituir pelo link do Google Drive ou PDF em assets/
-  },
+  links: OFFICIAL_LINKS,
 
   // Músicas em Destaque (Baseado no Mídia Kit 2K27)
   tracks: [
@@ -39,10 +45,10 @@ window.SITE_CONFIG = {
       category: "sucessos",
       year: "DVD 10 Anos",
       cover: "assets/images/cover-pode-ir.jpg",
-      spotifyUrl: "https://open.spotify.com/",
-      youtubeUrl: "https://youtube.com/@fabiovarela-oficial",
-      appleUrl: "https://music.apple.com/",
-      deezerUrl: "https://www.deezer.com/",
+      spotifyUrl: OFFICIAL_LINKS.spotifyArtist,
+      youtubeUrl: OFFICIAL_LINKS.youtubeChannel,
+      appleUrl: OFFICIAL_LINKS.appleMusicArtist,
+      deezerUrl: OFFICIAL_LINKS.deezerArtist,
     },
     {
       id: "fusca-do-meu-vo",
@@ -52,10 +58,10 @@ window.SITE_CONFIG = {
       category: "sucessos",
       year: "Sucesso",
       cover: "assets/images/cover-fusca.jpg",
-      spotifyUrl: "https://open.spotify.com/",
-      youtubeUrl: "https://youtube.com/@fabiovarela-oficial",
-      appleUrl: "https://music.apple.com/",
-      deezerUrl: "https://www.deezer.com/",
+      spotifyUrl: OFFICIAL_LINKS.spotifyArtist,
+      youtubeUrl: OFFICIAL_LINKS.youtubeChannel,
+      appleUrl: OFFICIAL_LINKS.appleMusicArtist,
+      deezerUrl: OFFICIAL_LINKS.deezerArtist,
     },
     {
       id: "queijo-curado",
@@ -65,10 +71,10 @@ window.SITE_CONFIG = {
       category: "lancamentos",
       year: "2026",
       cover: "assets/images/cover-queijo-curado.jpg",
-      spotifyUrl: "https://open.spotify.com/",
-      youtubeUrl: "https://youtube.com/@fabiovarela-oficial",
-      appleUrl: "https://music.apple.com/",
-      deezerUrl: "https://www.deezer.com/",
+      spotifyUrl: OFFICIAL_LINKS.spotifyArtist,
+      youtubeUrl: OFFICIAL_LINKS.youtubeChannel,
+      appleUrl: OFFICIAL_LINKS.appleMusicArtist,
+      deezerUrl: OFFICIAL_LINKS.deezerArtist,
     },
     {
       id: "adeus-bye-bye",
@@ -78,10 +84,10 @@ window.SITE_CONFIG = {
       category: "lancamentos",
       year: "2026",
       cover: "assets/images/cover-adeus-bye-bye.jpg",
-      spotifyUrl: "https://open.spotify.com/",
-      youtubeUrl: "https://youtube.com/@fabiovarela-oficial",
-      appleUrl: "https://music.apple.com/",
-      deezerUrl: "https://www.deezer.com/",
+      spotifyUrl: OFFICIAL_LINKS.spotifyArtist,
+      youtubeUrl: OFFICIAL_LINKS.youtubeChannel,
+      appleUrl: OFFICIAL_LINKS.appleMusicArtist,
+      deezerUrl: OFFICIAL_LINKS.deezerArtist,
     },
     {
       id: "quem-nao-quer-sou-eu",
@@ -91,10 +97,10 @@ window.SITE_CONFIG = {
       category: "lancamentos",
       year: "2026",
       cover: "assets/images/cover-quem-nao-quer.jpg",
-      spotifyUrl: "https://open.spotify.com/",
-      youtubeUrl: "https://youtube.com/@fabiovarela-oficial",
-      appleUrl: "https://music.apple.com/",
-      deezerUrl: "https://www.deezer.com/",
+      spotifyUrl: OFFICIAL_LINKS.spotifyArtist,
+      youtubeUrl: OFFICIAL_LINKS.youtubeChannel,
+      appleUrl: OFFICIAL_LINKS.appleMusicArtist,
+      deezerUrl: OFFICIAL_LINKS.deezerArtist,
     },
     {
       id: "paixao-bonita",
@@ -104,10 +110,10 @@ window.SITE_CONFIG = {
       category: "lancamentos",
       year: "2026",
       cover: "assets/images/cover-paixao-bonita.jpg",
-      spotifyUrl: "https://open.spotify.com/",
-      youtubeUrl: "https://youtube.com/@fabiovarela-oficial",
-      appleUrl: "https://music.apple.com/",
-      deezerUrl: "https://www.deezer.com/",
+      spotifyUrl: OFFICIAL_LINKS.spotifyArtist,
+      youtubeUrl: OFFICIAL_LINKS.youtubeChannel,
+      appleUrl: OFFICIAL_LINKS.appleMusicArtist,
+      deezerUrl: OFFICIAL_LINKS.deezerArtist,
     },
   ],
 
@@ -119,8 +125,8 @@ window.SITE_CONFIG = {
       tag: "DVD 10 Anos",
       duration: "Ao Vivo",
       thumbnail: "assets/images/hero-stage.jpg",
-      youtubeEmbedId: "", // Ex: "dQw4w9WgXcQ" (quando tiver o ID real do vídeo)
-      youtubeUrl: "https://youtube.com/@fabiovarela-oficial",
+      youtubeEmbedId: "",
+      youtubeUrl: OFFICIAL_LINKS.youtubeChannel,
     },
     {
       id: "fusca-remix",
@@ -129,7 +135,7 @@ window.SITE_CONFIG = {
       duration: "Remix",
       thumbnail: "assets/images/cover-fusca.jpg",
       youtubeEmbedId: "",
-      youtubeUrl: "https://youtube.com/@fabiovarela-oficial",
+      youtubeUrl: OFFICIAL_LINKS.youtubeChannel,
     },
     {
       id: "pode-ir-dvd",
@@ -138,7 +144,7 @@ window.SITE_CONFIG = {
       duration: "Ao Vivo",
       thumbnail: "assets/images/cover-pode-ir.jpg",
       youtubeEmbedId: "",
-      youtubeUrl: "https://youtube.com/@fabiovarela-oficial",
+      youtubeUrl: OFFICIAL_LINKS.youtubeChannel,
     },
   ],
 
